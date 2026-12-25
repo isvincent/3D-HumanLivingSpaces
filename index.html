@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>棲居：人類居住空間演變 3D 導覽</title>
+<meta name="description" content="從岩棚火塘到火星基地，走進十六個時代的家。可旋轉、縮放、剖開的 3D 模型，附國語語音導覽、可互動的人物與物品。">
+<meta name="theme-color" content="#F3F5F1">
+<meta property="og:title" content="棲居：人類居住空間演變 3D 導覽">
+<meta property="og:description" content="從岩棚火塘到火星基地，走進十六個時代的家。">
+<meta property="og:image" content="assets/icons/og.jpg">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="棲居">
+<link rel="preload" href="assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="assets/js/app.js"></script>
+</head>
+<body class="is-home">
+<a class="skip" href="#panel">跳到場景說明</a>
+<main id="view" aria-label="3D 場景"></main>
+<div id="labels" aria-hidden="false"></div>
+<header id="brand"><button id="homeBtn" type="button" title="回到首頁全景"><b>棲居</b><span>人類居住空間演變</span></button></header>
+<section id="hero" aria-label="網站介紹">
+<h1>棲居</h1>
+<p>一萬七千年前，人圍著火塘。今天，有人住在離地四百公里的軌道上。沿著這條河，走進十六個時代的家。</p>
+<div class="row"><button id="startTour" class="btn pri" type="button">開始語音導覽</button><button id="startFree" class="btn" type="button">自己逛逛</button></div>
+<p class="hint" id="heroHint">點河邊的模型，就能走進去。</p>
+</section>
+<aside id="panel" tabindex="-1" aria-label="場景說明" hidden></aside>
+<nav id="tools" aria-label="工具"></nav>
+<div id="pop" role="dialog" aria-label="設定" hidden></div>
+<section id="cap" aria-label="語音導覽" hidden></section>
+<nav id="line" aria-label="時間軸"></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<div id="veil" aria-live="polite"><div><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M4 30V16L24 4L44 16V30H30V20H18V30Z"/></svg><p id="veilT">正在搭建場景</p></div></div>
+<noscript><p class="ns">這個網站需要啟用 JavaScript，才能顯示 3D 場景。</p></noscript>
+</body>
+</html>
